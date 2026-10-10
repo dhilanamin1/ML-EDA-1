@@ -1,6 +1,6 @@
 # Biweekly Report
 
-# Dhilan, [Last Name]
+# Dhilan, Amin
 
 ## Dropout_FashionMNIST_Keras.ipynb
 
